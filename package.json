@@ -10,7 +10,7 @@
     "test": "vitest"
   },
   "dependencies": {
-    "next": "15.3.5",
+    "next": "16.1.5",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-force-graph-2d": "^1.28.0"
